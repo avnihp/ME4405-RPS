@@ -1,0 +1,22 @@
+# MediaPipe model files (large binaries, auto-downloaded on first run)
+*.task
+
+# Data & logs
+rps_data_sample/
+exported_model/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
